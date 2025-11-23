@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>register</title>
+    <link rel="stylesheet" type="text/css" href="/static/styles.css">
+</head>
+<body>
+    <div align="center">
+        <div align="center" class="border">
+            <div class="header">
+                <h1 class="word">Register</h1>
+            </div>
+            <h2 class="word">
+                <form action="/index.html" method="POST">
+                    <div class="msg">
+                        {{msg}}
+                    </div>
+            
+                    <input id="username" name="username" type="text" placeholder="Enter your username" class="textbox" /><br><br>
+            
+                    <input id="password" name="password" type="password" placeholder="Enter your password" class="textbox" /><br><br>
+
+                    <input id="email" name="email" type="text" placeholder="Enter your email" class="textbox" /><br><br>
+            
+                    <input type="submit" value="Sign up" class="btn" href="welcome.html"><br> <br>
+                </form>
+            </h2>
+            <p>Already have an account? <a class="bottom" href="/index">Sign in here</a></p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* Global */
+body {
+    background: #0e1117;
+    font-family: "Poppins", sans-serif;
+    color: #e3e6ed;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Card Container */
+.card {
+    background: #151a24;
+    width: 340px;
+    padding: 25px 30px;
+    border-radius: 16px;
+    border: 1px solid #272c38;
+    box-shadow: 0 0 25px rgba(106, 77, 252, 0.12);
+    text-align: center;
+}
+
+/* Header Text */
+.header {
+    font-size: 20px;
+    font-weight: 700;
+    color: #83c9ff;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+.textbox {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #11141c;
+    border: 1px solid #2e3343;
+    color: #ffffff;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.textbox:focus {
+    border-color: #6a4dfc;
+    box-shadow: 0 0 6px rgba(106, 77, 252, 0.5);
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    background: #6a4dfc;
+    color: #ffffff;
+    border: none;
+    padding: 11px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #583ae5;
+}
+
+/* Sub Text */
+.bottom {
+    font-size: 13px;
+    margin-top: 18px;
+    opacity: 0.7;
+}
+
+/* Divider */
+hr {
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #6a4dfc, transparent);
+}
